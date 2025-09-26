@@ -1,0 +1,57 @@
+.first{
+    background-image: url(../pic/mobac.jpg);
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    height: 100vh;
+
+    
+}
+.one_first{
+    height: 100%;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.84);
+}
+.h2{
+    text-align: center;
+    padding-top: 40vh;
+ 
+}
+.second{
+   
+    height: 127vh;
+    /* background-color: transparent; */
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+.am{
+    text-decoration: none;
+    color: lavenderblush;
+}
+.cards{
+    background-color: rgba(112, 128, 144, 0.151);
+}
+.cards:hover{
+    transform: scale(1.1);
+    transition: 2s;
+}
+.botnos{
+    margin: auto;
+    /* background-color: green; */
+    width: 17%;
+}
+.third{
+    background-color: gray;
+    height: 100px;
+    width: 100%;
+    position: relative;
+}
+h4{
+    position: absolute;
+    top: 40px;
+}
+
+.hrakat h3{
+    text-align: center;
+}
