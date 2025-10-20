@@ -2,7 +2,7 @@ from django.db import models
 
 
 class product(models.Model):
-    price = models.DecimalField(max_digits=9, decimal_places=3)
+    price = models.DecimalField(max_digits=9, decimal_places=2)
     name = models.CharField(max_length=100)
     image = models.ImageField(upload_to="products/")
     stock = models.IntegerField(default=0)

@@ -67,8 +67,15 @@ class product_list(LoginRequiredMixin,ListView):
 
 class login(LoginView):
    template_name="mo/login.html"
+   
+   
    def get_success_url(self):
-      return reverse_lazy("home")
+        return reverse_lazy("home")
+
+   def form_invalid(self, form):
+        
+        messages.error(self.request, "Invalid username or password.")
+        return super().form_invalid(form)
 
 class logout(LogoutView):
    next_page="login"
